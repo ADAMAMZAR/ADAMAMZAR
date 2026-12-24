@@ -22,6 +22,8 @@ jobs:
         run: python scripts/generate_squares.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: set a PAT secret with read:user + repo to include private contributions
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
       - name: Commit if any card changed
         run: |
           git diff --quiet assets/ && exit 0

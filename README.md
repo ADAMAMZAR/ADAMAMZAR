@@ -2,54 +2,39 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/squares-log.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/squares-log-light.svg" />
-    <img src="./assets/squares-log.svg" alt="Adam Amzar: AI Engineer and CS undergraduate — pixel portrait, terminal with latest commits, and tech stack, all drawn in red contribution squares" width="100%" />
+    <img src="./assets/squares-log.svg" alt="Adam Amzar — pixel portrait, ADAM, git log, and tech stack" width="100%" />
   </picture>
 </p>
-
-<p align="center">
-  <a href="https://adamamzar.my">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/adamamzar">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:adamnajmin15@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://leetcode.com/adamamzar">LeetCode</a>
-</p>
-
----
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/squares-stats.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/squares-stats-light.svg" />
-    <img src="./assets/squares-stats.svg" alt="Adam's GitHub stats as red square bar charts, a language grid, and a contribution streak graph" width="100%" />
+    <img src="./assets/squares-stats.svg" alt="Adam's GitHub stats, languages waffle grid, and contribution streak" width="100%" />
   </picture>
 </p>
-
----
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/squares-projects.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/squares-projects-light.svg" />
-    <img src="./assets/squares-projects.svg" alt="Adam's featured projects and social links as red-bordered square cards" width="100%" />
+    <img src="./assets/squares-projects.svg" alt="Adam's pinned GitHub projects" width="100%" />
   </picture>
 </p>
 
----
-
-## LeetCode
-
 <p align="center">
-  <a href="https://leetcode.com/adamamzar">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/adamamzar?theme=dark&ext=activity" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/adamamzar?theme=light&ext=activity" />
-      <img src="https://leetcard.jacoblin.cool/adamamzar?theme=dark&ext=activity" alt="Adam's LeetCode statistics" width="100%" />
-    </picture>
-  </a>
+  <a href="https://adamamzar.my"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/squares-social-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/squares-social-portfolio-light.svg" /><img src="./assets/squares-social-portfolio.svg" alt="Portfolio" width="23.5%" /></picture></a>
+  <a href="https://github.com/ADAMAMZAR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/squares-social-github.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/squares-social-github-light.svg" /><img src="./assets/squares-social-github.svg" alt="GitHub" width="23.5%" /></picture></a>
+  <a href="https://linkedin.com/in/adamamzar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/squares-social-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/squares-social-linkedin-light.svg" /><img src="./assets/squares-social-linkedin.svg" alt="LinkedIn" width="23.5%" /></picture></a>
+  <a href="mailto:adamnajmin15@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/squares-social-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/squares-social-email-light.svg" /><img src="./assets/squares-social-email.svg" alt="Email" width="23.5%" /></picture></a>
 </p>
 
 <p align="center">
-  <em>Build useful things. Learn relentlessly. Ship with care.</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/squares-footer.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/squares-footer-light.svg" />
+    <img src="./assets/squares-footer.svg" alt="git push origin main progress bar" width="100%" />
+  </picture>
 </p>
 
-<!-- The squares cards above regenerate daily via .github/workflows/squares.yml,
-     rebuilt from live GitHub numbers by scripts/generate_squares.py. -->
+<!-- Regenerated daily via .github/workflows/squares.yml by scripts/generate_squares.py. -->
