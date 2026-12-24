@@ -1,0 +1,32 @@
+name: Update squares cards
+
+on:
+  schedule:
+    - cron: "41 3 * * *"  # daily, off the busy hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  squares:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow for the pixel portrait
+        run: pip install pillow
+      - name: Generate the squares cards from live GitHub data
+        run: python scripts/generate_squares.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if any card changed
+        run: |
+          git diff --quiet assets/ && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/squares-*.svg
+          git commit -m "chore: update squares cards [skip ci]"
+          git push
